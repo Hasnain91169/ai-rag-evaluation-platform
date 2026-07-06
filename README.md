@@ -130,7 +130,7 @@ The demo uses deterministic stubbed models (no API costs) with optional Vercel P
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/ai-rag-evaluation-platform.git
+git clone https://github.com/Hasnain91169/ai-rag-evaluation-platform.git
 cd ai-rag-evaluation-platform
 
 # Start all services (Rails, Python FastAPI, PostgreSQL with pgvector)
@@ -204,6 +204,8 @@ The dashboard shows metrics grouped by prompt version:
 | v1     | 0.82 | 0.71 | 145ms | 47 |
 | v2     | 0.89 | 0.73 | 152ms | 38 |
 | v3     | 0.91 | 0.78 | 148ms | 21 |
+
+> **Note:** These figures come from the deterministic stub embeddings/generation used for reproducible, API-free demos — they exercise the framework, not a real model's quality. The platform is the artefact; swap in real models to get meaningful numbers.
 
 This enables A/B testing of prompt changes with real metrics.
 
@@ -347,4 +349,4 @@ MIT
 
 ## Contact
 
-Questions or feedback? Open an issue or reach out at [your-email@example.com]
+Questions or feedback? Open an issue or reach out at [hasjaved17@gmail.com](mailto:hasjaved17@gmail.com)
