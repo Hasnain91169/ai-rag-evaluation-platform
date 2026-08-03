@@ -347,4 +347,4 @@ MIT
 
 ## Contact
 
-Questions or feedback? Open an issue or reach out at [your-email@example.com]
+Questions or feedback? Open an issue or reach out at [HasJaved17@gmail.com]
